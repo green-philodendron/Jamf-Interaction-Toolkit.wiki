@@ -16,6 +16,13 @@ Starting in v4.2 the presentation delay has been greatly enhanced. Now each app 
   * This checks the `as.log` of Zoom.us. If it contains content then it means the screen sharing has been activated.
   * _Limitation: This only checks if the user has used screen sharing in their current Zoom session. The file stays with the content and doesn't erase after the user stops sharing their screen, sadly. May have a better solution later_.
 
+## Do Not Disturb (as of v5.0)
+By default UEX is configured to treat a user setting `Do Not Disturb` in **Notification Center** as if the user is in a presentation. See [Presentation Delay](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/99-Presentation-Delay) for more info. This can be disabled globally with the below steps.
+* Open `00-UEX-Jamf-Interaction-no-grep.sh`
+* In the **`Jamf Interaction Configuration`** section
+  * Change `supportDoNotDisturb=true` to `false`
+
+
 ## Actions
 * Delay the prompt for 1 hour for up to 3 times  in case they are in a long meeting
 * If they’re still in meetings then force the dialog to show

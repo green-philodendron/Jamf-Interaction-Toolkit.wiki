@@ -54,7 +54,14 @@ If you use the Help Desk Ticket feature in combination with compliance, then the
   * Change `ServiceDeskName="IT Support"` to whatever you want
   * For example `ServiceDeskName="IT Helpdesk"`
 
+## Do Not Disturb (as of v5.0)
+By default UEX is configured to treat a user setting `Do Not Disturb` in **Notification Center** as if the user is in a presentation. See [Presentation Delay](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/99-Presentation-Delay) for more info. This can be disabled globally with the below steps.
+* Open `00-UEX-Jamf-Interaction-no-grep.sh`
+* In the **`Jamf Interaction Configuration`** section
+  * Change `supportDoNotDisturb=true` to `false`
+
 # Setting Custom Paths
+
 The default location where logs, UEX plists and the image/app resources are stored is in `/Library/Application Support/JAMF/UEX`. If you need, to for whatever reason, move this then you can: 
 * Open `00-UEX-Jamf-Interaction-no-grep.sh`
 * In the **`Jamf Interaction Configuration`** section
@@ -65,6 +72,7 @@ The default location where logs, UEX plists and the image/app resources are stor
 * **If you've already been using UEX in your environment, then you can replace the script contents in the `UEX - Deferral Detection` extension attribute with `UEX - Deferral Detection.sh` in the `Extension Attribute` folder. 😜**
 
 # UEX Resources Package
+
 The UEX Resources package contains all the parts needed to make UEX work.
 * `battery_white.png`
   * Used for the battery plugin message and install at logout when power is required.
@@ -77,6 +85,7 @@ The UEX Resources package contains all the parts needed to make UEX work.
   * This is used for the Application restriction functionality of being notified that a user requires help clearing disk space. see the wiki page for this [Creating Helpdesk tickets via App Restriction](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/06-Space-Detection-Notification-Service-Desk-Tickets#creating-helpdesk-tickets-via-app-restriction).
 
 ## Customising Please Wait (Xcode required)
+
 If you want to update the title and icon in the **PleaseWait.app** open the project in Xcode from the `PleaseWaitMini` folder. 
 
 1. Open `PleaseWait.xcodeproj` in `./PleaseWaitMini/`
@@ -88,9 +97,11 @@ If you want to update the title and icon in the **PleaseWait.app** open the proj
 
 
 ## Custom Images  
+
 1. Add custom `SelfServiceIcon` and/or `customLogo` images you want to the payload under `./Packages/payload/Library/Application Support/JAMF/UEX/resources/`
 
 ## Building the Package 
+
 1. Once you've added all the resources you'd like then run then open **Terminal.app**.
 1. Type `sudo sh` and drag the `build_pkg.sh` from `./Packages/` into the terminal window
 1. Hit **return** and enter in your **password**.
