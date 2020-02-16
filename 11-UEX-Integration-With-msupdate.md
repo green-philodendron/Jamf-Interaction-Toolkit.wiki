@@ -4,7 +4,7 @@
 
 Microsoft AutoUpdate contains lots of already native powerful features for keeping apps up-to-date. Features such as [Setting a deadline](https://docs.microsoft.com/en-us/deployoffice/mac/mau-deadline), or as an alternative, [Deploying from the App Store](https://docs.microsoft.com/en-us/deployoffice/mac/deploy-mac-app-store).
 
-The key things that it doesn't have are, [Presentation Delay](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/99-Presentation-Delay), and **Custom Branding**. Thus, msupdate integration with UEX was born!
+The key things that it doesn't have are, [Presentation Delay](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/99-Presentation-Delay), and **Custom Branding**. Thus, msupdate integration with UEX was born!
 
 Thankfully Microsoft AutoUpdate supports [msupdate](https://docs.microsoft.com/en-us/deployoffice/mac/update-office-for-mac-using-msupdate) a CLI for checking for and managing updates. 
 
@@ -43,7 +43,7 @@ Thankfully Microsoft AutoUpdate supports [msupdate](https://docs.microsoft.com/e
   * **Checks**=`msupdate $associatedCheckForApp`
     * Examples: `msupdate word`, `msupdate excel`, or `msupdate powerpoint`
     * If you also add `ssavail` then check out the Self Service Use case below
-    * You can also add `compliance` to force updates for pesky/busy/non-compliant people. 😜 Check out [05-Compliance-Policies](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/05-Compliance-Policies)
+    * You can also add `compliance` to force updates for pesky/busy/non-compliant people. 😜 Check out [05-Compliance-Policies](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/05-Compliance-Policies)
   * **Apps to Quit or Block**= __leave blank__
   * **InstallDuration - Must be integer**=`5`
     * This is set automatically to 10 if theres an updated found
@@ -68,13 +68,13 @@ Thankfully Microsoft AutoUpdate supports [msupdate](https://docs.microsoft.com/e
 * Run this policy at **check-in**, **once every week**
 * Scope to **all computers**
 
-Check out the section [03-How-to-Deploy-UEX-Policies]((https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/03-How-to-Deploy-UEX-Policies) 
+Check out the section [03-How-to-Deploy-UEX-Policies]((https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/03-How-to-Deploy-UEX-Policies) 
 
 # Self Service Use Case
 
 No admin rights are required to use the Microsoft AutoUpdate.app. So rather than using individual self service polices you can create a Self Service Policy to just open `/Library/Application Support/Microsoft/MAU2.0/Microsoft AutoUpdate.app`.
 
-This is the script I use to open things with policies. [jamf-open-file-with-parameter](https://github.com/cubandave/jamf-open-file-with-parameter) 
+This is the script I use to open things with policies. [jamf-open-file-with-parameter](https://github.com/green-philodendron/jamf-open-file-with-parameter) 
 
 # Important Considerations
 

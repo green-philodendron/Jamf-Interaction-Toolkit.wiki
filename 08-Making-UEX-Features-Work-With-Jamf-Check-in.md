@@ -48,6 +48,6 @@ By modifying `com.jamfsoftware.task.1.plist` with this key and value it will all
 
 ## Deployment of Solution
 
-This script can be deployed automatically to all clients with the [API Config Tool](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/00-Setting-up-UEX-Including-Branding-and-Customising-UEX#api-config-tool) or you can deploy it to clients selectively on your own. And as always...
+This script can be deployed automatically to all clients with the [API Config Tool](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/00-Setting-up-UEX-Including-Branding-and-Customising-UEX#api-config-tool) or you can deploy it to clients selectively on your own. And as always...
 
 # TEST TEST TEST!!! (not in production) 😉😜

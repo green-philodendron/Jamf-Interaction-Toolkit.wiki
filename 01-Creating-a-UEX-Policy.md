@@ -1,6 +1,6 @@
 # Basic Principles
 
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/how%20UEX%20policies%20work.png)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/how%20UEX%20policies%20work.png)
 
 * With the conversion to running UEX from the Jamf server there are several benefits:
   * All UEX Policies utilise the same scripts
@@ -30,7 +30,7 @@ All script parameters are **Limited to 256 Characters** due to a limitation with
   * Good example: **Google;Chrome;55.13.123**
   * **Bad** Example: **Microsoft_;Office 2016; 15.30**
   * **Bad** Example: **Microsoft :Office 2016; 15.30**
-* Now with v4.1+ you can add the number of GB as in integer to this parameter.  [more info](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/06-Space-Detection-Notification-Service-Desk-Tickets.md)
+* Now with v4.1+ you can add the number of GB as in integer to this parameter.  [more info](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/06-Space-Detection-Notification-Service-Desk-Tickets.md)
   * **For Example**  "Apple;macOS Mojave;10.14.4;20"
   * **Another example** "Adobe;Illustrator;19.2;5"
 
@@ -39,7 +39,7 @@ All script parameters are **Limited to 256 Characters** due to a limitation with
 * **Not** case sensitive
 * This is where the actions are set for how the UEX will behave.
 * There are many combinations for the UEX behavior depending on the requirements for the changes.
-* See **[09 Checks...All the Options for UEX](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/09-Checks...-All-the-Options-for-UEX)** for more information as well.
+* See **[09 Checks...All the Options for UEX](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/09-Checks...-All-the-Options-for-UEX)** for more information as well.
 * **Must** be separated by spaces
   * Good example: **Quit Restart ssavail**
   * Good example: **Restart power**

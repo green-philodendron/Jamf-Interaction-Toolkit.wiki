@@ -1,6 +1,6 @@
 # Branding
 The main goal with UEX is to a have custom branded and therefore trusted interaction with your users. To achieve this, an admin is capable of customsing UEX in many different ways. Before uploading the scripts to your Jamf Pro Server you'll want to personlize the experience a little and in v4.2 this is easier. All changes need to happen in the main script `00-UEX-Jamf-Interaction-no-grep.sh`. There is a plist created (`/Library/Preferences/github.cubandave.uex.plist`) so that other scripts will have the same settings.
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/custom-uex-it-crowd-512.png)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/custom-uex-it-crowd-512.png)
 
 ## Logo
 UEX will automatically use your Self Service Branding if you use the native [Jamf Self Service for macOS Branding Settings](https://docs.jamf.com/jamf-pro/administrator-guide/Jamf_Self_Service_for_macOS_Branding_Settings.html). Otherwise you can opt to customise this with packaged images.
@@ -74,7 +74,7 @@ The UEX Resources package contains all the parts needed to make UEX work.
   * used to show a continuous progress bar for long installs that reminds user of the UEX requirements such as restarts, logouts, and not opening certain apps.
   * **may change this to cocoaDialog in the future**
 * `User Needs Helps Clearing Space.app`
-  * This is used for the Application restriction functionality of being notified that a user requires help clearing disk space. see the wiki page for this [Creating Helpdesk tickets via App Restriction](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/06-Space-Detection-Notification-Service-Desk-Tickets#creating-helpdesk-tickets-via-app-restriction).
+  * This is used for the Application restriction functionality of being notified that a user requires help clearing disk space. see the wiki page for this [Creating Helpdesk tickets via App Restriction](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/06-Space-Detection-Notification-Service-Desk-Tickets#creating-helpdesk-tickets-via-app-restriction).
 
 ## Customising Please Wait (Xcode required)
 If you want to update the title and icon in the **PleaseWait.app** open the project in Xcode from the `PleaseWaitMini` folder. 
@@ -82,7 +82,7 @@ If you want to update the title and icon in the **PleaseWait.app** open the proj
 1. Open `PleaseWait.xcodeproj` in `./PleaseWaitMini/`
 1. To update icon simply replace the `PleaseWait.icns` in `/Jamf-Interaction-Toolkit/PleaseWaitMini/` (512x512px recommended)
 1. To update the title bar go the `MainMenu.XIP` and change the title in the inspector attributes
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/PleaseWaitMini_title_edit.png)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/PleaseWaitMini_title_edit.png)
 1. Build the project with your own teamID/Cert. (You may have to update some parts of the project to recommended strings but it should still work.)
 1. Replace the `PleaseWait.app` that's in `./Packages/payload/Library/Application Support/JAMF/UEX/resources/`
 
@@ -104,17 +104,17 @@ sudo sh "./Packages/build_pkg.sh"
 ```
 
 ### About customising the path
-Please see [Setting Custom Paths](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/00-Setting-up-UEX-Including-Branding-and-Customising-UEX/setting-custom-paths)
+Please see [Setting Custom Paths](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/00-Setting-up-UEX-Including-Branding-and-Customising-UEX/setting-custom-paths)
 
 # Uploading to your Jamf Pro Server
 
 *  Create your UEXresourcesInstaller PKG with build.sh
 *  Upload the Package to your jamf Pro Server
 *  Upload the 'UEX - Deferral Detection.xml' Extension Attibute to your jamf Pro Server
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/ext_attr_upload.png)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/ext_attr_upload.png)
 *  Upload all the scripts in the 'Scripts' folder to your jamf Pro Server
 
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/scripts_upload.png)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/scripts_upload.png)
 **Note: You can also create the scripts on the jamf pro server just make sure to keep the names** (.sh optional)
 
 
@@ -126,7 +126,7 @@ Now all you have to do is run the script, `UEX Jamf Pro configuration tool.sh` i
 
 * Note: The tool will save your answers in `~/Library/Preferences/github.cubandave.uex.plist` 
   * **except your password of course**
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/uex-API-config.gif)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/uex-API-config.gif)
 * If you use Jamf Cloud you'll want to anwer `Yes` to the first question
   * Also may be needed if you're having issues running the tool
 * Add your Jamf Pro URL
@@ -136,7 +136,7 @@ Now all you have to do is run the script, `UEX Jamf Pro configuration tool.sh` i
   * Hit **return** to use the default
 * Copy and paste the package name of your UEX Resources
 * To make a policy that makes the check-in daemon compatible with UEX you should answer `Yes` to the question `Do you want to modify the Check-in Launch Daemon?`
-  * See [08-Making-UEX-Features-Work-With-Jamf-Check-in](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/08-Making-UEX-Features-Work-With-Jamf-Check-in) for more information.
+  * See [08-Making-UEX-Features-Work-With-Jamf-Check-in](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/08-Making-UEX-Features-Work-With-Jamf-Check-in) for more information.
 * Enable helpdesk ticket notification with restricted software (true or false)
   * If true specify the name of the app
   * Hit **return** to use the default

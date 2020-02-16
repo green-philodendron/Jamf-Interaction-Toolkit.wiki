@@ -3,7 +3,7 @@
 **Highly recommended to avoid unwanted behavior**
 
 
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/how%20UEX%20policies%20work.png)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/how%20UEX%20policies%20work.png)
 
 
 ## Key Components

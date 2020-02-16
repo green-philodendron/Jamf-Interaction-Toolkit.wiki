@@ -64,4 +64,4 @@ This is setup just in case you have rolled out a deployment without the deployme
 * If **Power** is required then it will loop around and wait for the user the plug in power
 * If they do not have power available they can select that button and the postpone will be set for one hour.
 
-![](https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/no-charger.png)
+![](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/no-charger.png)

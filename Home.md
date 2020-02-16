@@ -11,13 +11,13 @@
 ## Tools used
 
 * JamfHelper
-* <img src="https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/jamf.png" width="48">
+* <img src="https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/jamf.png" width="48">
 
 * [CocoaDialog](https://cocoadialog.com/v2/)
-* <img src="https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/cocoadialog.png" width="48">
+* <img src="https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/cocoadialog.png" width="48">
 
 * PleaseWaitMini forked from [MacBrained](https://github.com/macbrained/User-Interfaces)
-* <img src="https://github.com/cubandave/Jamf-Interaction-Toolkit/blob/master/images/pleasewait.png" width="48">
+* <img src="https://github.com/green-philodendron/Jamf-Interaction-Toolkit/blob/master/images/pleasewait.png" width="48">
 
 
 ## Main Features

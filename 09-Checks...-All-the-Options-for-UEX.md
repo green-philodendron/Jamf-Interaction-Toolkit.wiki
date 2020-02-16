@@ -36,7 +36,7 @@ Check | Wording/Action
 
 #### COMPLIANCE
 * Flag that will force the policy to run if the user ignores it after 3 times past their postpone limit (1 time if critical)
-* See [Compliance-Policies](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/05-Compliance-Policies) for more info
+* See [Compliance-Policies](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/05-Compliance-Policies) for more info
 
 # Wording and popup tweaks
 
@@ -104,12 +104,12 @@ Check | Wording/Action
 
 #### SUSPACKAGE
 * Checks for Apple software updates and presents the right interactions.
-* See the section **[Apple-Software-Updates-via-UEX](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/04-Apple-Software-Updates-via-UEX)** for more info 
+* See the section **[Apple-Software-Updates-via-UEX](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/04-Apple-Software-Updates-via-UEX)** for more info 
 
 
 #### MSUPDATE (as of v5.0)
 * This is used in combination with application flags to check for and install updates using the `msupdate` tool in **Microsoft AutoUpdate.app**
-* Check out [11-UEX-Integration-With-msupdate](https://github.com/cubandave/Jamf-Interaction-Toolkit/wiki/11-UEX-Integration-With-msupdate) for more info
+* Check out [11-UEX-Integration-With-msupdate](https://github.com/green-philodendron/Jamf-Interaction-Toolkit/wiki/11-UEX-Integration-With-msupdate) for more info
 * Application Flags:
   * Microsoft Word (check=`word`)
   * Microsoft Excel (check=`excel`)
